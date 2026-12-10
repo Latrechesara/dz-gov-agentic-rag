@@ -1,0 +1,266 @@
+{
+  "summary": {
+    "simple": {
+      "count": 8,
+      "source_hit": 1.0,
+      "ref_hit": 1.0,
+      "fact_coverage": 0.312,
+      "citation_ok": 1.0,
+      "avg_latency_s": 12.203
+    },
+    "agent": {
+      "count": 8,
+      "source_hit": 1.0,
+      "ref_hit": 1.0,
+      "fact_coverage": 0.312,
+      "citation_ok": 1.0,
+      "avg_latency_s": 13.486
+    }
+  },
+  "results": {
+    "simple": [
+      {
+        "id": "q01_F2026085_c72",
+        "question": "Quelles sont les conditions de distribution des compléments alimentaires selon l'Art. 53?",
+        "answerable": true,
+        "source_hit": 1.0,
+        "ref_hit": 1.0,
+        "fact_coverage": 0.0,
+        "citation_ok": 1.0,
+        "latency_s": 7.531,
+        "retrieved_sources": [
+          "F2026085.pdf"
+        ],
+        "answer": "Selon l'Article 53 du décret, la distribution et la commercialisation des compléments alimentaires doivent s’effectuer exclusivement au sein du réseau de distribution pharmaceutique, c'est-à-dire dans les établissements pharmaceutiques de distribution des produits pharmaceutiques et les officines de pharmacie. \n\n(Source: F2026085.pdf | Date: 2026-12-06 | Réf: Art. 53)",
+        "mode": "simple"
+      },
+      {
+        "id": "q02_F2026084_c30",
+        "question": "Quels sont les changements de fonction au ministère de la justice selon le décret présidentiel du 6 Joumada Ethania 1448?",
+        "answerable": true,
+        "source_hit": 1.0,
+        "ref_hit": 1.0,
+        "fact_coverage": 0.0,
+        "citation_ok": 1.0,
+        "latency_s": 8.59,
+        "retrieved_sources": [
+          "F2026084.pdf"
+        ],
+        "answer": "Selon le décret présidentiel du 6 Joumada Ethania 1448 correspondant au 16 novembre 2026, les changements de fonction au ministère de la justice incluent :\n\n1. La nomination de sous-directeurs au ministère de la justice.\n2. La nomination d'une membre au tribunal des conflits.\n3. La nomination de magistrats.\n4. La mise fin aux fonctions d'un sous-directeur au ministère de la justice.\n5. La mise fin aux fonctions à la direction générale de l'administration pénitentiaire et de la réinsertion au ministère de la justice.\n\nCes informations proviennent de l'extrait du fichier source F2026084.pdf, daté du 2026-12-02, et se trouvent dans le chunk 7 et le chunk 2.",
+        "mode": "simple"
+      },
+      {
+        "id": "q03_F2026085_c100",
+        "question": "Quels sont les changements de fonction mentionnés dans le décret exécutif du 7 Joumada Ethania 1448?",
+        "answerable": true,
+        "source_hit": 1.0,
+        "ref_hit": 1.0,
+        "fact_coverage": 0.0,
+        "citation_ok": 1.0,
+        "latency_s": 9.932,
+        "retrieved_sources": [
+          "F2026085.pdf"
+        ],
+        "answer": "Le décret exécutif du 7 Joumada Ethania 1448, correspondant au 17 novembre 2026, mentionne les changements de fonction suivants :\n\n1. Fin des fonctions de M. Abou El Arbah Kaddouri, sous-directeur des rémunérations et du régime social à la direction générale de la fonction publique et de la réforme administrative, qui est appelé à exercer une autre fonction (F2026085.pdf, date : 2026-12-06, chunk 100).\n\n2. Fin des fonctions de M. Hakim Taleb, directeur de la protection des droits de l'enfant à l'organe national de la protection et de la promotion de l'enfance, qui est appelé à réintégrer son grade d’origine (F2026085.pdf, date : 2026-12-06, chunk 100).\n\n3. Fin des fonctions de M. Hocine Benabdelouahab, directeur délégué aux travaux publics de l'ex-circonscription administrative d'Aflou à la wilaya de Laghouat, qui est appelé à exercer une autre fonction (F2026085.pdf, date : 2026-12-06, chunk 108).\n\n4. Nommer M. Abou El Arbah Kaddouri comme directeur de l'application et de l'audit à la direction générale de la fonction publique et de la réforme administrative (F2026085.pdf, date : 2026-12-06, chunk 108).\n\n5. Nommer des directeurs des moudjahidine et des ayants droit dans certaines wilayas (F2026085.pdf, date : 2026-12-06, chunk 5). \n\nCes changements de fonction sont tous relatifs à des décisions prises le 17 novembre 2026.",
+        "mode": "simple"
+      },
+      {
+        "id": "q04_F2026084_c6",
+        "question": "Quels sont les décrets présidentiels mentionnés dans le Journal Officiel du 2 décembre 2026?",
+        "answerable": true,
+        "source_hit": 1.0,
+        "ref_hit": 1.0,
+        "fact_coverage": 0.0,
+        "citation_ok": 1.0,
+        "latency_s": 32.595,
+        "retrieved_sources": [
+          "F2026084.pdf"
+        ],
+        "answer": "Les décrets présidentiels mentionnés dans le Journal Officiel du 2 décembre 2026 sont les suivants :\n\n1. Décret présidentiel du 6 Joumada Ethania 1448 correspondant au 16 novembre 2026 mettant fin aux fonctions de l'inspecteur général de l'ex-ministère de l'agriculture et du développement rural (F2026084.pdf, date : 2026-12-02, chunk 4).\n   \n2. Décret présidentiel du 6 Joumada Ethania 1448 correspondant au 16 novembre 2026 mettant fin aux fonctions du directeur général de l'office national des terres agricoles (F2026084.pdf, date : 2026-12-02, chunk 4).\n\n3. Décret présidentiel du 6 Joumada Ethania 1448 correspondant au 16 novembre 2026 mettant fin aux fonctions du secrétaire général de la chambre nationale d'agriculture (F2026084.pdf, date : 2026-12-02, chunk 4).\n\n4. Décret présidentiel du 6 Joumada Ethania 1448 correspondant au 16 novembre 2026 mettant fin aux fonctions du directeur général de l'institut technique du développement de l'agronomie saharienne (F2026084.pdf, date : 2026-12-02, chunk 4 et chunk 32).\n\n5. Décrets présidentiels du 6 Joumada Ethania 1448 correspondant au 16 novembre 2026 mettant fin à des fonctions à la Cour constitutionnelle (F2026084.pdf, date : 2026-12-02, chunk 4 et chunk 32).\n\n6. Décret présidentiel du 6 Joumada Ethania 1448 correspondant au 16 novembre 2026 mettant fin aux fonctions à l'ex-ministère des affaires étrangères et de la communauté nationale à l'étranger (F2026084.pdf, date : 2026-12-02, chunk 2).\n\n7. Décret présidentiel du 6 Joumada Ethania 1448 correspondant au 16 novembre 2026 mettant fin aux fonctions à la direction générale de l'administration pénitentiaire et de la réinsertion au ministère de la justice (F2026084.pdf, date : 2026-12-02, chunk 2).\n\n8. Décret présidentiel du 6 Joumada Ethania 1448 correspondant au 16 novembre 2026 mettant fin aux fonctions d'un sous-directeur au ministère de la justice (F2026084.pdf, date : 2026-12-02, chunk 2).\n\n9. Décret présidentiel du 6 Joumada Ethania 1448 correspondant au 16 novembre 2026 mettant fin aux fonctions du chef de cabinet du ministre des finances (F2026084.pdf, date : 2026-12-02, chunk 3).\n\n10. Décret présidentiel du 6 Joumada Ethania 1448 correspondant au 16 novembre 2026 mettant fin aux fonctions d'un directeur d'études à l'inspection générale des finances au ministère des finances (F2026084.pdf, date : 2026-12-02, chunk 3).\n\n11. Décret présidentiel du 6 Joumada Ethania 1448 correspondant au 16 novembre 2026 mettant fin aux fonctions d'une chargée d'études et de synthèse au ministère des finances (F2026084.pdf, date : 2026-12-02, chunk 3).\n\n12. Décret présidentiel du 6 Joumada Ethania 1448 correspondant au 16 novembre 2026 mettant fin aux fonctions de l'inspectrice générale du ministère de l'industrie pharmaceutique (F2026084.pdf, date : 2026-12-02, chunk 3).\n\nCes décrets portent principalement sur la cessation de fonctions dans divers ministères et institutions.",
+        "mode": "simple"
+      },
+      {
+        "id": "q05_F2026085_c99",
+        "question": "Quels sont les composants mentionnés dans le texte ?",
+        "answerable": true,
+        "source_hit": 1.0,
+        "ref_hit": 1.0,
+        "fact_coverage": 1.0,
+        "citation_ok": 1.0,
+        "latency_s": 19.38,
+        "retrieved_sources": [
+          "F2026085.pdf"
+        ],
+        "answer": "Les composants mentionnés dans le texte sont :\n\n- Les vitamines\n- Les sels minéraux\n- Les substances à but nutritionnel ou physiologique\n- Les plantes et les extraits de plantes\n- Autres composants\n\n(Source: F2026085.pdf | Date: 2026-12-06 | Réf: chunk 99)",
+        "mode": "simple"
+      },
+      {
+        "id": "q06_F2026084_c75",
+        "question": "Quels sont les matériaux mentionnés dans le texte concernant l'aménagement extérieur ?",
+        "answerable": true,
+        "source_hit": 1.0,
+        "ref_hit": 1.0,
+        "fact_coverage": 1.0,
+        "citation_ok": 1.0,
+        "latency_s": 5.446,
+        "retrieved_sources": [
+          "F2026084.pdf"
+        ],
+        "answer": "Les matériaux mentionnés concernant l'aménagement extérieur sont :\n\n- Caoutchouc chloré\n- Cellule photoélectrique\n- Matelas laine de verre\n- Panneau isotherme\n- Polyuréthane\n- Pneumatique\n- Plaque PVC\n\n(Source: F2026084.pdf | Date: 2026-12-02 | Réf: chunk 75)",
+        "mode": "simple"
+      },
+      {
+        "id": "q07_F2026085_c84",
+        "question": "Quels sont les critères mentionnés pour l'utilisation de plantes dans les compléments alimentaires ?",
+        "answerable": true,
+        "source_hit": 1.0,
+        "ref_hit": 1.0,
+        "fact_coverage": 0.0,
+        "citation_ok": 1.0,
+        "latency_s": 9.066,
+        "retrieved_sources": [
+          "F2026085.pdf"
+        ],
+        "answer": "Les critères mentionnés pour l'utilisation de plantes dans les compléments alimentaires sont les suivants :\n\n1. **Caractérisation** : Toute plante, préparation de plante ou matière première végétale doit être soumise à un procédé de caractérisation basé sur des spécifications internes ou des référentiels reconnus pour assurer sa qualité, sa sécurité et sa traçabilité (Article 12).\n\n2. **Identification** : Chaque plante, préparation de plante ou matière première végétale doit être identifiée par sa dénomination scientifique complète, son nom vernaculaire, son chimiotype, le cas échéant, ainsi que sa partie utilisée (Article 11).\n\n3. **Autorisation préalable** : L'utilisation de plantes, de préparations de plantes et de matières premières végétales dans les compléments alimentaires destinés à la consommation humaine nécessite une autorisation préalable des services habilités du ministre chargé de l’agriculture (Article 12).\n\n4. **Quantités maximales** : L'utilisation de plantes ou préparations de plantes ne doit pas conduire à un dépassement des quantités maximales en nutriments ou en substances à but nutritionnel ou physiologique (Article 13).\n\n5. **Sécurité** : Les compléments alimentaires doivent être sûrs et ne pas porter atteinte à la santé, à la sécurité et aux intérêts du consommateur (Article 14).\n\nCes critères visent à garantir la sécurité et la qualité des compléments alimentaires contenant des ingrédients d'origine végétale. \n\nSources : F2026085.pdf, 2026-12-06, Articles 11, 12, 13, 14.",
+        "mode": "simple"
+      },
+      {
+        "id": "q08_F2026084_c66",
+        "question": "Quels types de portes sont mentionnés dans le texte ?",
+        "answerable": true,
+        "source_hit": 1.0,
+        "ref_hit": 1.0,
+        "fact_coverage": 0.5,
+        "citation_ok": 1.0,
+        "latency_s": 5.087,
+        "retrieved_sources": [
+          "F2026084.pdf"
+        ],
+        "answer": "Les types de portes mentionnés dans le texte sont :\n\n1. Porte-fenêtre en bois avec cadre\n2. Porte-fenêtre en PVC avec cadre\n3. Porte isoplane avec cadre\n4. Porte pleine en bois avec cadre\n5. Porte en PVC avec cadre\n\n(Source: F2026084.pdf | Date: 2026-12-02 | Réf: chunk 66)",
+        "mode": "simple"
+      }
+    ],
+    "agent": [
+      {
+        "id": "q01_F2026085_c72",
+        "question": "Quelles sont les conditions de distribution des compléments alimentaires selon l'Art. 53?",
+        "answerable": true,
+        "source_hit": 1.0,
+        "ref_hit": 1.0,
+        "fact_coverage": 0.0,
+        "citation_ok": 1.0,
+        "latency_s": 8.137,
+        "retrieved_sources": [
+          "F2026085.pdf"
+        ],
+        "answer": "Selon l'Article 53 du décret, la distribution et la commercialisation des compléments alimentaires doivent s’effectuer exclusivement au sein du réseau de distribution pharmaceutique, c'est-à-dire dans les établissements pharmaceutiques de distribution des produits pharmaceutiques et les officines de pharmacie. (Source: F2026085.pdf | Date: 2026-12-06 | Réf: Art. 53)",
+        "mode": "agent"
+      },
+      {
+        "id": "q02_F2026084_c30",
+        "question": "Quels sont les changements de fonction au ministère de la justice selon le décret présidentiel du 6 Joumada Ethania 1448?",
+        "answerable": true,
+        "source_hit": 1.0,
+        "ref_hit": 1.0,
+        "fact_coverage": 0.0,
+        "citation_ok": 1.0,
+        "latency_s": 30.112,
+        "retrieved_sources": [
+          "F2026084.pdf"
+        ],
+        "answer": "Selon le décret présidentiel du 6 Joumada Ethania 1448 correspondant au 16 novembre 2026, les changements de fonction au ministère de la justice sont les suivants :\n\n1. Mise fin aux fonctions à la direction générale de l'administration pénitentiaire et de la réinsertion, exercées par :\n   - Samira Zekri, directrice d'études ;\n   - Seddik Tazerout, directeur des finances, des infrastructures et des moyens ;\n   - M'Hamed Ouldhammou, sous-directeur des infrastructures de base ;\n   - Fethi Haddadou, sous-directeur des moyens généraux.\n\n2. Mise fin aux fonctions de sous-directeur de la prospective, exercées par M. Faisal Chenati, appelé à exercer une autre fonction.\n\nCes informations proviennent de l'extrait du chunk 30 (F2026084.pdf | Date: 2026-12-02 | Réf: chunk 30).",
+        "mode": "agent"
+      },
+      {
+        "id": "q03_F2026085_c100",
+        "question": "Quels sont les changements de fonction mentionnés dans le décret exécutif du 7 Joumada Ethania 1448?",
+        "answerable": true,
+        "source_hit": 1.0,
+        "ref_hit": 1.0,
+        "fact_coverage": 0.0,
+        "citation_ok": 1.0,
+        "latency_s": 10.952,
+        "retrieved_sources": [
+          "F2026085.pdf"
+        ],
+        "answer": "Le décret exécutif du 7 Joumada Ethania 1448, correspondant au 17 novembre 2026, mentionne plusieurs changements de fonction :\n\n1. Fin des fonctions de M. Abou El Arbah Kaddouri, sous-directeur des rémunérations et du régime social à la direction générale de la fonction publique et de la réforme administrative, qui est appelé à exercer une autre fonction.\n2. Fin des fonctions de M. Hakim Taleb, directeur de la protection des droits de l'enfant à l'organe national de la protection et de la promotion de l'enfance, qui est appelé à réintégrer son grade d’origine.\n3. Fin des fonctions de M. Hocine Benabdelouahab, directeur délégué aux travaux publics de l'ex-circonscription administrative d'Aflou à la wilaya de Laghouat, qui est également appelé à exercer une autre fonction.\n\n(Source: F2026085.pdf | Date: 2026-12-06 | Réf: chunk 100)",
+        "mode": "agent"
+      },
+      {
+        "id": "q04_F2026084_c6",
+        "question": "Quels sont les décrets présidentiels mentionnés dans le Journal Officiel du 2 décembre 2026?",
+        "answerable": true,
+        "source_hit": 1.0,
+        "ref_hit": 1.0,
+        "fact_coverage": 0.0,
+        "citation_ok": 1.0,
+        "latency_s": 18.88,
+        "retrieved_sources": [
+          "F2026084.pdf"
+        ],
+        "answer": "Les décrets présidentiels mentionnés dans le Journal Officiel du 2 décembre 2026 sont les suivants :\n\n1. Décret mettant fin aux fonctions de l'inspecteur général de l'ex-ministère de l'agriculture et du développement rural (F2026084.pdf, 2026-12-02, chunk 4).\n2. Décret mettant fin aux fonctions du directeur général de l'office national des terres agricoles (F2026084.pdf, 2026-12-02, chunk 4).\n3. Décret mettant fin aux fonctions du secrétaire général de la chambre nationale d'agriculture (F2026084.pdf, 2026-12-02, chunk 4).\n4. Décret mettant fin aux fonctions du directeur général de l'institut technique du développement de l'agronomie saharienne (F2026084.pdf, 2026-12-02, chunk 4).\n5. Décrets mettant fin à des fonctions à la Cour constitutionnelle (F2026084.pdf, 2026-12-02, chunk 4).\n6. Décret portant nomination de sous-directeurs au ministère de la justice (F2026084.pdf, 2026-12-02, chunk 7).\n7. Décret portant nomination d'une membre au tribunal des conflits (F2026084.pdf, 2026-12-02, chunk 7).\n8. Décret portant nomination de magistrats (F2026084.pdf, 2026-12-02, chunk 7).\n9. Décret portant nomination de la chef de cabinet du ministre des finances (F2026084.pdf, 2026-12-02, chunk 7).\n10. Décret portant nomination du directeur du centre de recherche en sciences (F2026084.pdf, 2026-12-02, chunk 7).\n11. Décret mettant fin aux fonctions à l'ex-ministère des affaires étrangères et de la communauté nationale à l'étranger (F2026084.pdf, 2026-12-02, chunk 2).\n12. Décret mettant fin aux fonctions à la direction générale de l'administration pénitentiaire et de la réinsertion au ministère de la justice (F2026084.pdf, 2026-12-02, chunk 2).\n13. Décret mettant fin aux fonctions d'un sous-directeur au ministère de la justice (F2026084.pdf, 2026-12-02, chunk 2).\n14. Décret mettant fin aux fonctions du chef de cabinet du ministre des finances (F2026084.pdf, 2026-12-02, chunk 3).\n15. Décret mettant fin aux fonctions d'un directeur d'études à l'inspection générale des finances au ministère des finances (F2026084.pdf, 2026-12-02, chunk 3).\n16. Décret mettant fin aux fonctions d'une chargée d'études et de synthèse au ministère des finances (F2026084.pdf, 2026-12-02, chunk 3).\n17. Décret mettant fin aux fonctions de l'inspectrice générale du ministère de l'industrie pharmaceutique (F2026084.pdf, 2026-12-02, chunk 3).\n\nCes décrets concernent principalement des mises à fin de fonctions dans divers ministères et institutions.",
+        "mode": "agent"
+      },
+      {
+        "id": "q05_F2026085_c99",
+        "question": "Quels sont les composants mentionnés dans le texte ?",
+        "answerable": true,
+        "source_hit": 1.0,
+        "ref_hit": 1.0,
+        "fact_coverage": 1.0,
+        "citation_ok": 1.0,
+        "latency_s": 9.87,
+        "retrieved_sources": [
+          "F2026085.pdf"
+        ],
+        "answer": "Les composants mentionnés dans le texte sont :\n\n1. Les vitamines\n2. Les sels minéraux\n3. Les substances à but nutritionnel ou physiologique\n4. Les plantes et les extraits de plantes\n5. Autres composants\n\n(Source : F2026085.pdf | Date : 2026-12-06 | Réf : chunk 95 et chunk 99)",
+        "mode": "agent"
+      },
+      {
+        "id": "q06_F2026084_c75",
+        "question": "Quels sont les matériaux mentionnés dans le texte concernant l'aménagement extérieur ?",
+        "answerable": true,
+        "source_hit": 1.0,
+        "ref_hit": 1.0,
+        "fact_coverage": 1.0,
+        "citation_ok": 1.0,
+        "latency_s": 13.109,
+        "retrieved_sources": [
+          "F2026084.pdf"
+        ],
+        "answer": "Les matériaux mentionnés concernant l'aménagement extérieur sont :\n\n- Caoutchouc chloré\n- Cellule photoélectrique\n- Matelas laine de verre\n- Panneau isotherme\n- Polyuréthane\n- Pneumatique\n- Plaque PVC\n\n(Source: F2026084.pdf | Date: 2026-12-02 | Réf: chunk 75)",
+        "mode": "agent"
+      },
+      {
+        "id": "q07_F2026085_c84",
+        "question": "Quels sont les critères mentionnés pour l'utilisation de plantes dans les compléments alimentaires ?",
+        "answerable": true,
+        "source_hit": 1.0,
+        "ref_hit": 1.0,
+        "fact_coverage": 0.0,
+        "citation_ok": 1.0,
+        "latency_s": 10.223,
+        "retrieved_sources": [
+          "F2026085.pdf"
+        ],
+        "answer": "Les critères mentionnés pour l'utilisation de plantes dans les compléments alimentaires incluent :\n\n1. **Caractérisation** : Toute plante, préparation de plante ou matière première végétale doit être soumise à un procédé de caractérisation basé sur des spécifications internes ou des référentiels reconnus pour assurer sa qualité, sa sécurité et sa traçabilité (Article 12).\n\n2. **Identification** : Chaque plante, préparation de plante ou matière première végétale doit être identifiée par sa dénomination scientifique complète, son nom vernaculaire, son chimiotype, le cas échéant, ainsi que sa partie utilisée (Article 11).\n\n3. **Autorisation préalable** : L'utilisation de ces ingrédients dans les compléments alimentaires destinés à la consommation humaine nécessite une autorisation préalable des services habilités du ministre chargé de l'agriculture (Article 12).\n\n4. **Quantités maximales** : L'utilisation de plantes ou préparations de plantes ne doit pas conduire à un dépassement des quantités maximales en nutriments ou en substances à but nutritionnel ou physiologique (Article 13).\n\n5. **Sécurité** : Les compléments alimentaires doivent être sûrs et ne pas porter atteinte à la santé, à la sécurité et aux intérêts du consommateur (Article 14).\n\nCes critères visent à garantir la sécurité et la qualité des compléments alimentaires contenant des plantes. \n\nSources : F2026085.pdf, Date : 2026-12-06, Articles 11, 12, 13, 14.",
+        "mode": "agent"
+      },
+      {
+        "id": "q08_F2026084_c66",
+        "question": "Quels types de portes sont mentionnés dans le texte ?",
+        "answerable": true,
+        "source_hit": 1.0,
+        "ref_hit": 1.0,
+        "fact_coverage": 0.5,
+        "citation_ok": 1.0,
+        "latency_s": 6.609,
+        "retrieved_sources": [
+          "F2026084.pdf"
+        ],
+        "answer": "Les types de portes mentionnés dans le texte sont :\n\n1. Porte-fenêtre en bois avec cadre\n2. Porte-fenêtre en PVC avec cadre\n3. Porte isoplane avec cadre\n4. Porte pleine en bois avec cadre\n5. Porte en PVC avec cadre\n\n(Source: F2026084.pdf | Date: 2026-12-02 | Réf: chunk 66)",
+        "mode": "agent"
+      }
+    ]
+  }
+}

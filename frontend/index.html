@@ -1,0 +1,507 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>JORADP Agentic RAG — Explorer</title>
+  <style>
+    :root {
+      --bg: #0b0f17;
+      --panel: #121826;
+      --panel-2: #182134;
+      --border: #263248;
+      --text: #e6edf7;
+      --muted: #94a3b8;
+      --accent: #38bdf8;
+      --accent-2: #a78bfa;
+      --ok: #34d399;
+      --err: #f87171;
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      font-family: Inter, system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.55;
+    }
+
+    .container {
+      max-width: 1180px;
+      margin: 0 auto;
+      padding: 28px 20px 60px;
+    }
+
+    header {
+      margin-bottom: 24px;
+      padding-bottom: 16px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 1.35rem;
+      font-weight: 700;
+      letter-spacing: -0.01em;
+    }
+
+    header p {
+      margin: 4px 0 0;
+      color: var(--muted);
+      font-size: 0.9rem;
+    }
+
+    .card {
+      background: var(--panel);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 18px;
+      margin-bottom: 18px;
+    }
+
+    label {
+      display: block;
+      font-size: 0.85rem;
+      color: var(--muted);
+      margin-bottom: 6px;
+      font-weight: 500;
+    }
+
+    textarea, input[type="number"] {
+      width: 100%;
+      background: var(--panel-2);
+      color: var(--text);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 10px 12px;
+      font-size: 0.95rem;
+      font-family: inherit;
+    }
+
+    textarea {
+      min-height: 84px;
+      resize: vertical;
+    }
+
+    .controls {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 14px;
+      margin-top: 14px;
+      align-items: end;
+    }
+
+    .mode-group {
+      display: flex;
+      gap: 8px;
+    }
+
+    .mode-btn {
+      flex: 1;
+      padding: 9px 12px;
+      border-radius: 8px;
+      border: 1px solid var(--border);
+      background: var(--panel-2);
+      color: var(--muted);
+      font-weight: 600;
+      font-size: 0.85rem;
+      cursor: pointer;
+    }
+
+    .mode-btn.active {
+      border-color: var(--accent);
+      color: var(--text);
+      background: rgba(56, 189, 248, 0.14);
+    }
+
+    .actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 16px;
+    }
+
+    button.primary {
+      background: var(--accent);
+      color: #061018;
+      border: none;
+      border-radius: 8px;
+      padding: 10px 18px;
+      font-weight: 700;
+      font-size: 0.9rem;
+      cursor: pointer;
+    }
+
+    button.secondary {
+      background: rgba(167, 139, 250, 0.16);
+      color: var(--text);
+      border: 1px solid rgba(167, 139, 250, 0.45);
+      border-radius: 8px;
+      padding: 10px 16px;
+      font-weight: 600;
+      font-size: 0.9rem;
+      cursor: pointer;
+    }
+
+    button:disabled {
+      opacity: 0.55;
+      cursor: not-allowed;
+    }
+
+    .samples {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 12px;
+    }
+
+    .chip {
+      background: var(--panel-2);
+      border: 1px solid var(--border);
+      color: var(--muted);
+      border-radius: 999px;
+      padding: 5px 12px;
+      font-size: 0.78rem;
+      cursor: pointer;
+    }
+
+    .chip:hover {
+      color: var(--text);
+      border-color: var(--accent);
+    }
+
+    .results-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 18px;
+    }
+
+    .results-grid.two-col {
+      grid-template-columns: repeat(auto-fit, minmax(440px, 1fr));
+    }
+
+    .meta-bar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 12px;
+    }
+
+    .badge {
+      background: var(--panel-2);
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      padding: 3px 9px;
+      font-size: 0.78rem;
+      color: var(--muted);
+    }
+
+    .badge strong { color: var(--text); }
+
+    .answer-box {
+      white-space: pre-wrap;
+      background: var(--panel-2);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 14px;
+      font-size: 0.94rem;
+    }
+
+    .feedback-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 8px;
+      margin-top: 12px;
+      padding-top: 10px;
+      border-top: 1px solid var(--border);
+      font-size: 0.84rem;
+      color: var(--muted);
+    }
+
+    .fb-btn {
+      background: var(--panel-2);
+      color: var(--text);
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      padding: 5px 10px;
+      font-size: 0.82rem;
+      cursor: pointer;
+    }
+
+    .fb-btn:hover {
+      border-color: var(--accent);
+    }
+
+    details {
+      margin-top: 12px;
+      background: var(--panel-2);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 10px 12px;
+    }
+
+    summary {
+      cursor: pointer;
+      font-size: 0.85rem;
+      font-weight: 600;
+      color: var(--accent);
+    }
+
+    .chunk {
+      border-top: 1px solid var(--border);
+      padding-top: 10px;
+      margin-top: 10px;
+      font-size: 0.82rem;
+    }
+
+    .chunk-meta {
+      color: var(--muted);
+      margin-bottom: 4px;
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-size: 0.75rem;
+    }
+
+    .error-box {
+      background: rgba(248, 113, 113, 0.12);
+      border: 1px solid rgba(248, 113, 113, 0.45);
+      color: #fecaca;
+      padding: 12px 14px;
+      border-radius: 8px;
+      font-size: 0.88rem;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div>
+        <h1>JORADP Agentic RAG</h1>
+        <p>Journal Officiel — Comparaison interactive entre <code>simple</code> et <code>agent</code></p>
+      </div>
+    </header>
+
+    <section class="card">
+      <label for="questionInput">Question juridique / réglementaire (FR)</label>
+      <textarea id="questionInput" placeholder="Posez une question sur les textes publiés au JORADP..."></textarea>
+
+      <div class="samples">
+        <span class="chip" data-q="Quelles sont les conditions de distribution des compléments alimentaires selon l'Art. 53 ?">Exemple Art. 53 (Compléments alimentaires)</span>
+        <span class="chip" data-q="Quelles sont les obligations liées aux marchés publics et au contrôle des dépenses ?">Exemple Marchés publics</span>
+        <span class="chip" data-q="Quel est le taux de la taxe sur les véhicules électriques prévu par la loi de finances 2027 ?">Test hors corpus (abstention)</span>
+      </div>
+
+      <div class="controls">
+        <div>
+          <label>Mode d'exécution</label>
+          <div class="mode-group">
+            <button type="button" class="mode-btn" data-mode="simple">simple</button>
+            <button type="button" class="mode-btn active" data-mode="agent">agent</button>
+          </div>
+        </div>
+
+        <div>
+          <label for="topKInput">Top-K chunks</label>
+          <input type="number" id="topKInput" value="5" min="1" max="20" />
+        </div>
+      </div>
+
+      <div class="actions">
+        <button type="button" class="primary" id="runBtn">Exécuter la requête</button>
+        <button type="button" class="secondary" id="compareBtn">Comparer simple vs agent</button>
+      </div>
+    </section>
+
+    <section id="resultsArea" class="results-grid"></section>
+  </div>
+
+  <script>
+    const API_BASE_URL = "http://127.0.0.1:8000";
+    let selectedMode = "agent";
+
+    const questionInput = document.getElementById("questionInput");
+    const topKInput = document.getElementById("topKInput");
+    const runBtn = document.getElementById("runBtn");
+    const compareBtn = document.getElementById("compareBtn");
+    const resultsArea = document.getElementById("resultsArea");
+
+    document.querySelectorAll(".mode-btn").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        document.querySelectorAll(".mode-btn").forEach((b) => b.classList.remove("active"));
+        btn.classList.add("active");
+        selectedMode = btn.dataset.mode;
+      });
+    });
+
+    document.querySelectorAll(".chip").forEach((chip) => {
+      chip.addEventListener("click", () => {
+        questionInput.value = chip.dataset.q;
+      });
+    });
+
+    function escapeHtml(str) {
+      return String(str ?? "")
+        .replaceAll("&", "&amp;")
+        .replaceAll("<", "&lt;")
+        .replaceAll(">", "&gt;")
+        .replaceAll('"', "&quot;");
+    }
+
+    async function queryMode(mode) {
+      const question = questionInput.value.trim();
+      const top_k = Math.max(1, Math.min(20, parseInt(topKInput.value, 10) || 5));
+
+      const res = await fetch(`${API_BASE_URL}/query`, {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ question, mode, top_k }),
+      });
+
+      const data = await res.json();
+      if (!res.ok) {
+        throw new Error(data.detail || `Erreur HTTP ${res.status}`);
+      }
+      return data;
+    }
+
+    async function sendFeedback(queryId, feedback, btnEl) {
+      if (queryId === undefined || queryId === null || queryId === "") return;
+      const container = btnEl?.closest(".feedback-row");
+
+      try {
+        const res = await fetch(`${API_BASE_URL}/feedback`, {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({ query_id: queryId, feedback }),
+        });
+        const result = await res.json();
+        if (!res.ok) throw new Error(result.detail || `HTTP ${res.status}`);
+
+        if (container) {
+          const label = feedback === "up" ? "👍 Utile" : "👎 À revoir";
+          container.innerHTML = `<span>Évaluation enregistrée : <strong>${label}</strong></span>`;
+        }
+      } catch (err) {
+        if (container) {
+          container.innerHTML = `<span style="color: var(--err);">Erreur feedback : ${escapeHtml(err.message)}</span>`;
+        }
+      }
+    }
+
+    function renderResultCard(mode, data, error = null) {
+      if (error) {
+        return `
+          <article class="card">
+            <div class="meta-bar">
+              <span class="badge">Mode: <strong>${escapeHtml(mode)}</strong></span>
+            </div>
+            <div class="error-box">${escapeHtml(error)}</div>
+          </article>
+        `;
+      }
+
+      const sources = (data.sources || []).join(", ") || "Aucun";
+      const refs = (data.article_refs || []).join(", ") || "N/A";
+      const docs = data.docs || [];
+
+      const feedbackHtml =
+        data.query_id !== undefined && data.query_id !== null
+          ? `
+            <div class="feedback-row">
+              <span>Évaluation humaine :</span>
+              <button type="button" class="fb-btn" onclick="sendFeedback(${Number(data.query_id)}, 'up', this)">👍 Utile</button>
+              <button type="button" class="fb-btn" onclick="sendFeedback(${Number(data.query_id)}, 'down', this)">👎 À revoir</button>
+            </div>
+          `
+          : "";
+
+      const chunksHtml = docs.length
+        ? docs
+            .map((doc, idx) => {
+              const src = doc.source_file || doc.doc_id || "source";
+              const ref = doc.article_ref || "—";
+              const rawScore = doc.score ?? doc.rrf_score ?? doc.similarity;
+              const score = typeof rawScore === "number" ? rawScore.toFixed(4) : "—";
+              const content = (doc.content || "").slice(0, 700);
+              return `
+                <div class="chunk">
+                  <div class="chunk-meta">#${idx + 1} · ${escapeHtml(src)} · Ref: ${escapeHtml(ref)} · Score: ${escapeHtml(score)}</div>
+                  <div>${escapeHtml(content)}${(doc.content || "").length > 700 ? "…" : ""}</div>
+                </div>
+              `;
+            })
+            .join("")
+        : `<div class="chunk">Aucun chunk retourné.</div>`;
+
+      return `
+        <article class="card">
+          <div class="meta-bar">
+            <span class="badge">Mode: <strong>${escapeHtml(data.mode || mode)}</strong></span>
+            <span class="badge">Latence: <strong>${escapeHtml(data.latency_s)}s</strong></span>
+            <span class="badge">Sources: <strong>${escapeHtml(sources)}</strong></span>
+            <span class="badge">Articles: <strong>${escapeHtml(refs)}</strong></span>
+          </div>
+          <div class="answer-box">${escapeHtml(data.answer || "Aucune réponse générée.")}</div>
+          ${feedbackHtml}
+          <details>
+            <summary>Chunks récupérés (${docs.length})</summary>
+            ${chunksHtml}
+          </details>
+        </article>
+      `;
+    }
+
+    function setLoading(isLoading) {
+      runBtn.disabled = isLoading;
+      compareBtn.disabled = isLoading;
+    }
+
+    runBtn.addEventListener("click", async () => {
+      const q = questionInput.value.trim();
+      if (!q) return;
+      setLoading(true);
+      resultsArea.className = "results-grid";
+      resultsArea.innerHTML = `<div class="card">Exécution en mode <strong>${escapeHtml(selectedMode)}</strong>...</div>`;
+      try {
+        const data = await queryMode(selectedMode);
+        resultsArea.innerHTML = renderResultCard(selectedMode, data);
+      } catch (err) {
+        resultsArea.innerHTML = renderResultCard(selectedMode, null, err.message);
+      } finally {
+        setLoading(false);
+      }
+    });
+
+    compareBtn.addEventListener("click", async () => {
+      const q = questionInput.value.trim();
+      if (!q) return;
+      setLoading(true);
+      resultsArea.className = "results-grid two-col";
+      resultsArea.innerHTML = `
+        <div class="card">Exécution en mode <strong>simple</strong>...</div>
+        <div class="card">Exécution en mode <strong>agent</strong>...</div>
+      `;
+
+      const [simpleRes, agentRes] = await Promise.allSettled([
+        queryMode("simple"),
+        queryMode("agent"),
+      ]);
+
+      const leftHtml =
+        simpleRes.status === "fulfilled"
+          ? renderResultCard("simple", simpleRes.value)
+          : renderResultCard("simple", null, simpleRes.reason?.message || "Erreur");
+
+      const rightHtml =
+        agentRes.status === "fulfilled"
+          ? renderResultCard("agent", agentRes.value)
+          : renderResultCard("agent", null, agentRes.reason?.message || "Erreur");
+
+      resultsArea.innerHTML = leftHtml + rightHtml;
+      setLoading(false);
+    });
+  </script>
+</body>
+</html>

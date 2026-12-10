@@ -1,0 +1,16 @@
+[project]
+name = "dz-gov-agentic-rag"
+version = "0.1.0"
+requires-python = ">=3.12"
+dependencies = [
+    "fastapi>=0.165.2",
+    "langgraph>=1.2.25",
+    "openai>=3.66.0",
+    "pgvector>=0.5.1",
+    "psycopg[binary]>=3.3.10",
+    "pydantic>=2.14.4",
+    "pydantic-settings>=2.16.4",
+    "pymupdf>=2.2",
+    "python-dotenv>=1.2.4",
+    "uvicorn>=0.56.0",
+]

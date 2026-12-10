@@ -1,0 +1,27 @@
+# Environment & Secrets
+.env
+.env.*
+!.env.example
+
+# Python & uv
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# Data & Ingestion Artifacts (keep sample/eval files if small, ignore heavy raw PDFs/chunks)
+data/*
+!data/.gitkeep
+# Uncomment below if you want students to have your offline eval dataset in Git:
+# !data/eval/
+
+# OS & Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

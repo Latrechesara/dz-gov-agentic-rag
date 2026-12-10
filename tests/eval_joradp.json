@@ -1,0 +1,121 @@
+[
+  {
+    "id": "q01_F2026085_c72",
+    "question": "Quelles sont les conditions de distribution des compléments alimentaires selon l'Art. 53?",
+    "expected_sources": [
+      "F2026085.pdf"
+    ],
+    "expected_article_refs": [
+      "Art. 53"
+    ],
+    "expected_facts": [
+      "La distribution et la commercialisation des compléments alimentaires doit s’effectuer au sein du réseau de distribution pharmaceutique.",
+      "Les établissements pharmaceutiques de distribution des produits pharmaceutiques sont inclus.",
+      "Les officines de pharmacie sont également incluses."
+    ],
+    "answerable": true
+  },
+  {
+    "id": "q02_F2026084_c30",
+    "question": "Quels sont les changements de fonction au ministère de la justice selon le décret présidentiel du 6 Joumada Ethania 1448?",
+    "expected_sources": [
+      "F2026084.pdf"
+    ],
+    "expected_article_refs": [],
+    "expected_facts": [
+      "M. Hamza Hadj Cherif appelé à exercer une autre fonction",
+      "Fin des fonctions de Samira Zekri, directrice d'études",
+      "Fin des fonctions de Seddik Tazerout, directeur des finances",
+      "Fin des fonctions de M. Faisal Chenati, sous-directeur de la prospective"
+    ],
+    "answerable": true
+  },
+  {
+    "id": "q03_F2026085_c100",
+    "question": "Quels sont les changements de fonction mentionnés dans le décret exécutif du 7 Joumada Ethania 1448?",
+    "expected_sources": [
+      "F2026085.pdf"
+    ],
+    "expected_article_refs": [],
+    "expected_facts": [
+      "M. Abou El Arbah Kaddouri a été démis de ses fonctions de sous-directeur des rémunérations et du régime social.",
+      "M. Hakim Taleb a été démis de ses fonctions de directeur de la protection des droits de l'enfant.",
+      "Les décrets exécutifs datent du 7 Joumada Ethania 1448 correspondant au 17 novembre 2026."
+    ],
+    "answerable": true
+  },
+  {
+    "id": "q04_F2026084_c6",
+    "question": "Quels sont les décrets présidentiels mentionnés dans le Journal Officiel du 2 décembre 2026?",
+    "expected_sources": [
+      "F2026084.pdf"
+    ],
+    "expected_article_refs": [],
+    "expected_facts": [
+      "Décret présidentiel du 6 Joumada Ethania 1448 portant nomination au ministère des affaires étrangères",
+      "Décret présidentiel du 6 Joumada Ethania 1448 portant nomination d'un ambassadeur extraordinaire et plénipotentiaire",
+      "Décret présidentiel du 6 Joumada Ethania 1448 portant nomination à la direction générale de l'administration pénitentiaire"
+    ],
+    "answerable": true
+  },
+  {
+    "id": "q05_F2026085_c99",
+    "question": "Quels sont les composants mentionnés dans le texte ?",
+    "expected_sources": [
+      "F2026085.pdf"
+    ],
+    "expected_article_refs": [],
+    "expected_facts": [
+      "Les vitamines",
+      "Les sels minéraux",
+      "Les substances à but nutritionnel ou physiologique",
+      "Les plantes et les extraits de plantes"
+    ],
+    "answerable": true
+  },
+  {
+    "id": "q06_F2026084_c75",
+    "question": "Quels sont les matériaux mentionnés dans le texte concernant l'aménagement extérieur ?",
+    "expected_sources": [
+      "F2026084.pdf"
+    ],
+    "expected_article_refs": [],
+    "expected_facts": [
+      "Caoutchouc chloré",
+      "Cellule photoélectrique",
+      "Matelas laine de verre",
+      "Panneau isotherme"
+    ],
+    "answerable": true
+  },
+  {
+    "id": "q07_F2026085_c84",
+    "question": "Quels sont les critères mentionnés pour l'utilisation de plantes dans les compléments alimentaires ?",
+    "expected_sources": [
+      "F2026085.pdf"
+    ],
+    "expected_article_refs": [],
+    "expected_facts": [
+      "Critères de pureté (microbiologie)",
+      "Matériaux de conditionnement utilisés et conditions de stockage",
+      "Surveillance après commercialisation du complément alimentaire",
+      "Autorisation préalable pour l’utilisation de plantes"
+    ],
+    "answerable": true
+  },
+  {
+    "id": "q08_F2026084_c66",
+    "question": "Quels types de portes sont mentionnés dans le texte ?",
+    "expected_sources": [
+      "F2026084.pdf"
+    ],
+    "expected_article_refs": [],
+    "expected_facts": [
+      "Porte-fenêtre en bois avec cadre",
+      "Porte-fenêtre en PVC avec cadre",
+      "Porte pleine en bois avec cadre",
+      "Porte en PVC avec cadre"
+    ],
+    "answerable": true
+  }
+]
