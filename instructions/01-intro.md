@@ -5,10 +5,35 @@ next_url: "02-environment.md"
 
 # 01 — Introduction: Why Agentic RAG for Algerian JORADP & Administrative Procedures?
 
-<p align="center">
-  <!-- Replace with your draw.io diagram showing Query Rewriter -> Router -> Hybrid Search -> Citation Grader -->
-  <img width="720" alt="Agentic RAG Workflow" src="docs/images/01-agentic-flow.png" />
-</p>
+```mermaid
+flowchart TB
+    subgraph Offline["1. Offline Ingestion & Evaluation"]
+        DOCS["JORADP Documents<br/>(data/)"] --> ING["Ingestion & Chunking<br/>(src/ingestion/)"]
+        ING --> LOAD["DB Loader<br/>(src/db/)"]
+        EVAL["Offline Eval<br/>(scripts/)"] -.-> HS
+    end
+
+    subgraph Runtime["2. Serving & Agentic RAG (uv / Host)"]
+        UI["Explorer UI<br/>(frontend/index.html :5500)"] -->|"POST /query<br/>POST /feedback"| API["FastAPI Backend<br/>(src/api/main.py :8000)"]
+        API --> GRAPH["LangGraph Workflow<br/>(src/agent/graph.py)"]
+        GRAPH -->|"simple mode"| HS["Hybrid Search<br/>(pgvector + French FTS)"]
+        GRAPH -->|"agent mode"| TOOLS["Agent Routing & Tools<br/>(src/tools/)"]
+        TOOLS --> HS
+        HS --> LLM["LLM Generation"]
+        LLM --> API
+    end
+
+    subgraph Docker["3. Docker Compose Stack"]
+        DB[("PostgreSQL 16 + pgvector<br/>(dz_gov_pgvector :5432)<br/>• document_chunks<br/>• query_logs")]
+        GRAF["Grafana<br/>(dz_gov_grafana :3000)<br/>• Provisioned Datasource<br/>• Live Judge Dashboard"]
+        DB -->|"SQL Queries (5s refresh)"| GRAF
+    end
+
+    LOAD --> DB
+    HS <-->|"Vector + Full-Text Query"| DB
+    API -->|"INSERT query_logs (RETURNING id)<br/>UPDATE feedback (up / down)"| DB
+```
+
 
 Welcome to **Module 01**! Before writing code or spinning up containers, you need a clear mental model of **what problem we are solving** and **why a basic RAG pipeline isn't enough** for Algerian legal and administrative information.
 
