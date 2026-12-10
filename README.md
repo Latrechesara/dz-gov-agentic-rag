@@ -1,5 +1,12 @@
 # JORADP Agentic RAG — Algerian Official Gazette Explorer & Telemetry Stack
 
+
+
+
+
+
+
+
 An end-to-end educational **Agentic Retrieval-Augmented Generation (RAG)** project built around the **Official Journal of the Algerian Republic (JORADP)**. It compares a direct **`simple` RAG** baseline against a **`LangGraph` `agent` workflow**, combines **hybrid retrieval** (`pgvector` semantic similarity + French full-text search), and includes a **human-as-judge explorer UI** backed by live **PostgreSQL + Grafana** telemetry.
 
 ---
@@ -115,6 +122,8 @@ uv run python -m http.server 5500 --directory frontend
 2. Ask a question in **`simple`** or **`agent`** mode and inspect the answer, retrieved sources, and latency.
 3. Click **👍 Utile** or **👎 À revoir** to submit human-as-judge feedback.
 4. Open **`http://127.0.0.1:3000`** in Grafana to watch latency and `up`/`down` ratings update live.
+
+<img width="1820" height="891" alt="grafana_dashboard_journ_raag" src="https://github.com/user-attachments/assets/bab7aeb8-9047-46b7-b6ce-f916fe674def" />
 
 ---
 
