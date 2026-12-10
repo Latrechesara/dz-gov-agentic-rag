@@ -2,9 +2,9 @@
 
 
 
+## Demo Video
 
-
-
+[![Watch the JORADP Agentic RAG Demo](https://img.youtube.com/vi/0KIaAQnpK7Y/hqdefault.jpg)](https://www.youtube.com/watch?v=0KIaAQnpK7Y)
 
 
 An end-to-end educational **Agentic Retrieval-Augmented Generation (RAG)** project built around the **Official Journal of the Algerian Republic (JORADP)**. It compares a direct **`simple` RAG** baseline against a **`LangGraph` `agent` workflow**, combines **hybrid retrieval** (`pgvector` semantic similarity + French full-text search), and includes a **human-as-judge explorer UI** backed by live **PostgreSQL + Grafana** telemetry.
