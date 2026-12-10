@@ -4,7 +4,7 @@ next_url: "03-ingestion-and-chunking.md"
 ---
 
 # 02 — Environment Setup with `uv` & Docker (`pgvector`)
-
+```mermaid
 flowchart TB
     subgraph Offline["1. Offline Ingestion & Evaluation (uv / Scripts)"]
         DOCS["JORADP Legal Documents<br/>(data/)"] --> ING["Ingestion & Chunking<br/>(src/ingestion/)"]
@@ -31,7 +31,7 @@ flowchart TB
     LOAD --> DB
     HS <-->|"Cosine + Full-Text Query"| DB
     API -->|"INSERT query_logs (RETURNING id)<br/>UPDATE feedback (up / down)"| DB
-
+```
 Welcome to **Module 02**! In this step, you will scaffold the project repository, configure your Python environment with **`uv`**, set up environment variables safely, and start a **PostgreSQL** database with the **`pgvector`** extension enabled.
 
 ---
