@@ -125,3 +125,8 @@ if __name__ == "__main__":
         Path("data/raw/joradp"),
         Path("data/processed/joradp_chunks.json"),
     )
+
+
+```bash
+uv run python -m src.ingestion.parse_joradp
+```
