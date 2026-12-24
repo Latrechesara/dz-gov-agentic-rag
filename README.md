@@ -25,34 +25,8 @@ An end-to-end educational **Agentic Retrieval-Augmented Generation (RAG)** proje
 
 ## Architecture Overview
 
-```mermaid
-flowchart TB
-    subgraph Offline["1. Offline Ingestion & Evaluation"]
-        DOCS["JORADP Documents<br/>(data/)"] --> ING["Ingestion & Chunking<br/>(src/ingestion/)"]
-        ING --> LOAD["DB Loader<br/>(src/db/)"]
-        EVAL["Offline Eval<br/>(scripts/)"] -.-> HS
-    end
+<img width="1344" height="756" alt="Gemini_Generated_Image_d928fef6ed037f83" src="https://github.com/user-attachments/assets/c9fd9980-418e-4fc6-a0ed-2dbf822ba260" />
 
-    subgraph Runtime["2. Serving & Agentic RAG (uv / Host)"]
-        UI["Explorer UI<br/>(frontend/index.html :5500)"] -->|"POST /query<br/>POST /feedback"| API["FastAPI Backend<br/>(src/api/main.py :8000)"]
-        API --> GRAPH["LangGraph Workflow<br/>(src/agent/graph.py)"]
-        GRAPH -->|"simple mode"| HS["Hybrid Search<br/>(pgvector + French FTS)"]
-        GRAPH -->|"agent mode"| TOOLS["Agent Routing & Tools<br/>(src/tools/)"]
-        TOOLS --> HS
-        HS --> LLM["LLM Generation"]
-        LLM --> API
-    end
-
-    subgraph Docker["3. Docker Compose Stack"]
-        DB[("PostgreSQL 16 + pgvector<br/>(dz_gov_pgvector :5432)<br/>• document_chunks<br/>• query_logs")]
-        GRAF["Grafana<br/>(dz_gov_grafana :3000)<br/>• Provisioned Datasource<br/>• Live Judge Dashboard"]
-        DB -->|"SQL Queries (5s refresh)"| GRAF
-    end
-
-    LOAD --> DB
-    HS <-->|"Vector + Full-Text Query"| DB
-    API -->|"INSERT query_logs (RETURNING id)<br/>UPDATE feedback (up / down)"| DB
-```
 
 ### Key Capabilities
 * **Hybrid Retrieval (`pgvector` + French FTS):** Combines dense vector embeddings with PostgreSQL full-text search for French legal and administrative texts.
