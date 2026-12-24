@@ -3,11 +3,8 @@ next_url: "01-intro.md"
 ---
 
 # 🇩🇿 Algerian JORADP & Administrative Procedures — Agentic RAG Workshop
+<img width="1344" height="756" alt="Gemini_Generated_Image_d928fef6ed037f83" src="https://github.com/user-attachments/assets/f8326b56-a843-4f62-bd8b-d423aeccddcf" />
 
-<p align="center">
-  <!-- Replace with your draw.io architecture diagram -->
-  <img width="720" alt="Agentic RAG Architecture" src="docs/images/architecture.png" />
-</p>
 
 Welcome to the **Algerian Legal & Administrative Agentic RAG Project**! In this hands-on, end-to-end AI Engineering workshop, you will evolve a basic search script into a production-ready, self-correcting **Agentic RAG system** tailored to Algeria.
 
