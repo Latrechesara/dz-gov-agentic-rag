@@ -5,10 +5,38 @@ next_url: "04-hybrid-retrieval.md"
 
 # 03 — Ingestion & Chunking: JORADP PDFs & Administrative Procedures
 
-<p align="center">
-  <!-- Optional diagram showing Raw PDFs/Guides -> Text Extraction -> Article/Section Chunking -> Metadata JSON -->
-  <img width="720" alt="Ingestion and Chunking Pipeline" src="docs/images/03-ingestion-chunking.png" />
-</p>
+``` mermaid
+flowchart LR
+    subgraph S1["1. Raw Inputs"]
+        PDF["JORADP PDFs<br/>(gazettes, decrees)"]
+        GUIDE["Admin Procedures<br/>(guides, checklists)"]
+    end
+
+    subgraph S2["2. Text Extraction"]
+        EXT["Layout & Text Parser<br/>(pages, tables, OCR fallback)"]
+        CLEAN["Normalization<br/>(headers, page numbers,<br/>French accents)"]
+        EXT --> CLEAN
+    end
+
+    subgraph S3["3. Structure-Aware Chunking"]
+        DET["Boundary Detection<br/>(Articles, Sections, Steps)"]
+        CHK["Chunks + Overlap<br/>(keep context intact)"]
+        DET --> CHK
+    end
+
+    subgraph S4["4. Metadata JSON"]
+        META["Structured Payload<br/>• doc_id / issue_date<br/>• article_ref / section<br/>• source_type / chunk_idx"]
+    end
+
+    PDF --> EXT
+    GUIDE --> EXT
+    CLEAN --> DET
+    CHK --> META
+
+
+
+
+```
 
 Welcome to **Module 03**! In this step, you will turn raw **JORADP** PDFs and **administrative procedure** documents into clean, structured chunks with rich metadata so your agent can filter by decree number, date, ministry, sector, language, or procedure checklist.
 
